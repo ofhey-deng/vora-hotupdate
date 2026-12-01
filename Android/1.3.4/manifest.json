@@ -6,10 +6,10 @@
   "code_base_id": "14d0ae4253674c7e8459c3332f440b5e",
   "files": [
     {
-      "path": "394c36f5fb0707de974875d39076a946d42f644cf31cb6220ffabb2ebabbe83d.bundle",
+      "path": "6316adc3cdd32257924ef6ab05ac5fdde61cbb4f010c502b99e56d5949030815.bundle",
       "kind": "bundle",
-      "size": 51699,
-      "sha256": "394c36f5fb0707de974875d39076a946d42f644cf31cb6220ffabb2ebabbe83d",
+      "size": 51703,
+      "sha256": "6316adc3cdd32257924ef6ab05ac5fdde61cbb4f010c502b99e56d5949030815",
       "dependencies": []
     },
     {
@@ -81,10 +81,10 @@
       ]
     },
     {
-      "path": "0236cb7d6fb6a28ec087582f37d611324e7d13462b4011f346943790fd32145a.bundle",
+      "path": "1cb84ef64f2a0453418956cc208c12bb0554a923dba3c0a0a95bc76662458411.bundle",
       "kind": "bundle",
-      "size": 221338,
-      "sha256": "0236cb7d6fb6a28ec087582f37d611324e7d13462b4011f346943790fd32145a",
+      "size": 219118,
+      "sha256": "1cb84ef64f2a0453418956cc208c12bb0554a923dba3c0a0a95bc76662458411",
       "dependencies": [
         "f91f24d8f7694ad8ff9fa0f1909f1b1549a4ad74f0d29d2d791ab4d3921bebf1.bundle",
         "f5e8457f1d102166b73ac342febfa229be52c02c4c9f81cb5c3f384cc055043a.bundle",
@@ -108,62 +108,62 @@
       ]
     },
     {
-      "path": "7cbb33fc8a13aafda71d0012de2cd94ee89b40c78ec4f6135885a014991dc50c.dll",
+      "path": "5acfb07e78e0898c85f646a8b3d723f882938c8511189e019ee36d8a2f1a759f.dll",
       "kind": "assembly",
       "size": 707072,
-      "sha256": "7cbb33fc8a13aafda71d0012de2cd94ee89b40c78ec4f6135885a014991dc50c",
+      "sha256": "5acfb07e78e0898c85f646a8b3d723f882938c8511189e019ee36d8a2f1a759f",
       "dependencies": null
     }
   ],
   "assets": [
     {
       "key": "localization/game_geography",
-      "path": "394c36f5fb0707de974875d39076a946d42f644cf31cb6220ffabb2ebabbe83d.bundle",
+      "path": "6316adc3cdd32257924ef6ab05ac5fdde61cbb4f010c502b99e56d5949030815.bundle",
       "asset_name": "assets/scripts/game/geography/json/geography_lang.jsonc"
     },
     {
       "key": "localization/remote_control",
-      "path": "394c36f5fb0707de974875d39076a946d42f644cf31cb6220ffabb2ebabbe83d.bundle",
+      "path": "6316adc3cdd32257924ef6ab05ac5fdde61cbb4f010c502b99e56d5949030815.bundle",
       "asset_name": "assets/scripts/remotecontrol/language.json"
     },
     {
       "key": "localization/game_center",
-      "path": "394c36f5fb0707de974875d39076a946d42f644cf31cb6220ffabb2ebabbe83d.bundle",
+      "path": "6316adc3cdd32257924ef6ab05ac5fdde61cbb4f010c502b99e56d5949030815.bundle",
       "asset_name": "assets/scripts/game/gamecenter/language.json"
     },
     {
       "key": "localization/cinema_en",
-      "path": "394c36f5fb0707de974875d39076a946d42f644cf31cb6220ffabb2ebabbe83d.bundle",
+      "path": "6316adc3cdd32257924ef6ab05ac5fdde61cbb4f010c502b99e56d5949030815.bundle",
       "asset_name": "assets/scripts/movie/content/language/cinema_en.json"
     },
     {
       "key": "localization/cinema_de",
-      "path": "394c36f5fb0707de974875d39076a946d42f644cf31cb6220ffabb2ebabbe83d.bundle",
+      "path": "6316adc3cdd32257924ef6ab05ac5fdde61cbb4f010c502b99e56d5949030815.bundle",
       "asset_name": "assets/scripts/movie/content/language/cinema_de.json"
     },
     {
       "key": "localization/cinema_zh-CN",
-      "path": "394c36f5fb0707de974875d39076a946d42f644cf31cb6220ffabb2ebabbe83d.bundle",
+      "path": "6316adc3cdd32257924ef6ab05ac5fdde61cbb4f010c502b99e56d5949030815.bundle",
       "asset_name": "assets/scripts/movie/content/language/cinema_zh-cn.json"
     },
     {
       "key": "localization/game_swarm",
-      "path": "394c36f5fb0707de974875d39076a946d42f644cf31cb6220ffabb2ebabbe83d.bundle",
+      "path": "6316adc3cdd32257924ef6ab05ac5fdde61cbb4f010c502b99e56d5949030815.bundle",
       "asset_name": "assets/scripts/game/swarm/language.json"
     },
     {
       "key": "localization/app_en",
-      "path": "394c36f5fb0707de974875d39076a946d42f644cf31cb6220ffabb2ebabbe83d.bundle",
+      "path": "6316adc3cdd32257924ef6ab05ac5fdde61cbb4f010c502b99e56d5949030815.bundle",
       "asset_name": "assets/content/localization/app_en.json"
     },
     {
       "key": "localization/app_de",
-      "path": "394c36f5fb0707de974875d39076a946d42f644cf31cb6220ffabb2ebabbe83d.bundle",
+      "path": "6316adc3cdd32257924ef6ab05ac5fdde61cbb4f010c502b99e56d5949030815.bundle",
       "asset_name": "assets/content/localization/app_de.json"
     },
     {
       "key": "localization/app_zh-CN",
-      "path": "394c36f5fb0707de974875d39076a946d42f644cf31cb6220ffabb2ebabbe83d.bundle",
+      "path": "6316adc3cdd32257924ef6ab05ac5fdde61cbb4f010c502b99e56d5949030815.bundle",
       "asset_name": "assets/content/localization/app_zh-cn.json"
     },
     {
@@ -1763,7 +1763,7 @@
     },
     {
       "key": "movie/cinema",
-      "path": "0236cb7d6fb6a28ec087582f37d611324e7d13462b4011f346943790fd32145a.bundle",
+      "path": "1cb84ef64f2a0453418956cc208c12bb0554a923dba3c0a0a95bc76662458411.bundle",
       "asset_name": "assets/scenes/vr_cinema_main.unity"
     },
     {
