@@ -6,10 +6,10 @@
   "code_base_id": "14d0ae4253674c7e8459c3332f440b5e",
   "files": [
     {
-      "path": "15a6b498d39cdebe2d420c8c27b5aeeb31cb5dc7d715964b9b5bfd3722e46ec3.bundle",
+      "path": "bc15180bc9e0411fd8a02a9214ec4e49de24bf9fc388d83c579490f378409b2b.bundle",
       "kind": "bundle",
-      "size": 51920,
-      "sha256": "15a6b498d39cdebe2d420c8c27b5aeeb31cb5dc7d715964b9b5bfd3722e46ec3",
+      "size": 63925,
+      "sha256": "bc15180bc9e0411fd8a02a9214ec4e49de24bf9fc388d83c579490f378409b2b",
       "dependencies": []
     },
     {
@@ -108,62 +108,62 @@
       ]
     },
     {
-      "path": "417baca8f72d7d7d821c82dfcc3ee1f0b05d0caee92245c9700c0cddd3a6dbc0.dll",
+      "path": "02f05a9812c10cb744d4761cf7b79d334810428ab485224090d0bb9ba9b3fd05.dll",
       "kind": "assembly",
-      "size": 709120,
-      "sha256": "417baca8f72d7d7d821c82dfcc3ee1f0b05d0caee92245c9700c0cddd3a6dbc0",
+      "size": 711680,
+      "sha256": "02f05a9812c10cb744d4761cf7b79d334810428ab485224090d0bb9ba9b3fd05",
       "dependencies": null
     }
   ],
   "assets": [
     {
       "key": "localization/game_geography",
-      "path": "15a6b498d39cdebe2d420c8c27b5aeeb31cb5dc7d715964b9b5bfd3722e46ec3.bundle",
+      "path": "bc15180bc9e0411fd8a02a9214ec4e49de24bf9fc388d83c579490f378409b2b.bundle",
       "asset_name": "assets/scripts/game/geography/json/geography_lang.jsonc"
     },
     {
       "key": "localization/remote_control",
-      "path": "15a6b498d39cdebe2d420c8c27b5aeeb31cb5dc7d715964b9b5bfd3722e46ec3.bundle",
+      "path": "bc15180bc9e0411fd8a02a9214ec4e49de24bf9fc388d83c579490f378409b2b.bundle",
       "asset_name": "assets/scripts/remotecontrol/language.json"
     },
     {
       "key": "localization/game_center",
-      "path": "15a6b498d39cdebe2d420c8c27b5aeeb31cb5dc7d715964b9b5bfd3722e46ec3.bundle",
+      "path": "bc15180bc9e0411fd8a02a9214ec4e49de24bf9fc388d83c579490f378409b2b.bundle",
       "asset_name": "assets/scripts/game/gamecenter/language.json"
     },
     {
       "key": "localization/cinema_en",
-      "path": "15a6b498d39cdebe2d420c8c27b5aeeb31cb5dc7d715964b9b5bfd3722e46ec3.bundle",
+      "path": "bc15180bc9e0411fd8a02a9214ec4e49de24bf9fc388d83c579490f378409b2b.bundle",
       "asset_name": "assets/scripts/movie/content/language/cinema_en.json"
     },
     {
       "key": "localization/cinema_de",
-      "path": "15a6b498d39cdebe2d420c8c27b5aeeb31cb5dc7d715964b9b5bfd3722e46ec3.bundle",
+      "path": "bc15180bc9e0411fd8a02a9214ec4e49de24bf9fc388d83c579490f378409b2b.bundle",
       "asset_name": "assets/scripts/movie/content/language/cinema_de.json"
     },
     {
       "key": "localization/cinema_zh-CN",
-      "path": "15a6b498d39cdebe2d420c8c27b5aeeb31cb5dc7d715964b9b5bfd3722e46ec3.bundle",
+      "path": "bc15180bc9e0411fd8a02a9214ec4e49de24bf9fc388d83c579490f378409b2b.bundle",
       "asset_name": "assets/scripts/movie/content/language/cinema_zh-cn.json"
     },
     {
       "key": "localization/game_swarm",
-      "path": "15a6b498d39cdebe2d420c8c27b5aeeb31cb5dc7d715964b9b5bfd3722e46ec3.bundle",
+      "path": "bc15180bc9e0411fd8a02a9214ec4e49de24bf9fc388d83c579490f378409b2b.bundle",
       "asset_name": "assets/scripts/game/swarm/language.json"
     },
     {
       "key": "localization/app_en",
-      "path": "15a6b498d39cdebe2d420c8c27b5aeeb31cb5dc7d715964b9b5bfd3722e46ec3.bundle",
+      "path": "bc15180bc9e0411fd8a02a9214ec4e49de24bf9fc388d83c579490f378409b2b.bundle",
       "asset_name": "assets/content/localization/app_en.json"
     },
     {
       "key": "localization/app_de",
-      "path": "15a6b498d39cdebe2d420c8c27b5aeeb31cb5dc7d715964b9b5bfd3722e46ec3.bundle",
+      "path": "bc15180bc9e0411fd8a02a9214ec4e49de24bf9fc388d83c579490f378409b2b.bundle",
       "asset_name": "assets/content/localization/app_de.json"
     },
     {
       "key": "localization/app_zh-CN",
-      "path": "15a6b498d39cdebe2d420c8c27b5aeeb31cb5dc7d715964b9b5bfd3722e46ec3.bundle",
+      "path": "bc15180bc9e0411fd8a02a9214ec4e49de24bf9fc388d83c579490f378409b2b.bundle",
       "asset_name": "assets/content/localization/app_zh-cn.json"
     },
     {
