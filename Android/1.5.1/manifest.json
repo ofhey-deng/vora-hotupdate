@@ -13,10 +13,10 @@
       "dependencies": []
     },
     {
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "kind": "bundle",
-      "size": 55271374,
-      "sha256": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76",
+      "size": 55269627,
+      "sha256": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45",
       "dependencies": []
     },
     {
@@ -108,10 +108,10 @@
       ]
     },
     {
-      "path": "9475cc88878802b1f9b2ccaf2e22c9ca25040a376621a8948c5a7c90cfc30b7c.dll",
+      "path": "beb36981b881a00ebe80c81efa3774d7c36be3c020d64b8711b87aa4c4be2d09.dll",
       "kind": "assembly",
       "size": 782336,
-      "sha256": "9475cc88878802b1f9b2ccaf2e22c9ca25040a376621a8948c5a7c90cfc30b7c",
+      "sha256": "beb36981b881a00ebe80c81efa3774d7c36be3c020d64b8711b87aa4c4be2d09",
       "dependencies": null
     }
   ],
@@ -208,222 +208,222 @@
     },
     {
       "key": "game/stellar/background_music",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/audio/stellar/exitthepremises.mp3"
     },
     {
       "key": "game/stellar/andromedaGalaxy",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/andromedagalaxy.png"
     },
     {
       "key": "game/stellar/blackHole",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/blackhole.png"
     },
     {
       "key": "game/stellar/blackHole2",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/blackhole2.png"
     },
     {
       "key": "game/stellar/butterflyNebula",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/butterflynebula.png"
     },
     {
       "key": "game/stellar/carinaNebula",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/carinanebula.png"
     },
     {
       "key": "game/stellar/cartwheelGalaxy",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/cartwheelgalaxy.png"
     },
     {
       "key": "game/stellar/centaurus",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/centaurus.png"
     },
     {
       "key": "game/stellar/crab",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/crab.png"
     },
     {
       "key": "game/stellar/crabSurround",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/crabsurround.png"
     },
     {
       "key": "game/stellar/earth",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/earth.jpg"
     },
     {
       "key": "game/stellar/earthClouds",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/earthclouds.png"
     },
     {
       "key": "game/stellar/galaxy",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/galaxy.png"
     },
     {
       "key": "game/stellar/horseheadNebula",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/horseheadnebula.png"
     },
     {
       "key": "game/stellar/equipment",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/scripts/game/stellar/data/stellar_equipment.json"
     },
     {
       "key": "game/stellar/hangar/st07",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/hangar/st-07.png"
     },
     {
       "key": "game/stellar/hangar/beehive",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/hangar/beehive.png"
     },
     {
       "key": "game/stellar/hangar/kestrel",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/hangar/kestrel.png"
     },
     {
       "key": "game/stellar/hangar/polarwanderer",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/hangar/polarwanderer.png"
     },
     {
       "key": "game/stellar/hangar/b21",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/hangar/b-21.png"
     },
     {
       "key": "game/stellar/hangar/xuannv",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/hangar/xuannv.png"
     },
     {
       "key": "game/stellar/beehive",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/beehive.json"
     },
     {
       "key": "game/stellar/beehive_flames",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/beehive-flames.json"
     },
     {
       "key": "game/stellar/kestrel",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/kestrel.json"
     },
     {
       "key": "game/stellar/kestrel_flames",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/kestrel-flames.json"
     },
     {
       "key": "game/stellar/polarwanderer",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/polarwanderer.json"
     },
     {
       "key": "game/stellar/polarwanderer_flames",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/polarwanderer-flames.json"
     },
     {
       "key": "game/stellar/b21",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/b-21.json"
     },
     {
       "key": "game/stellar/b21_flames",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/b-21-flames.json"
     },
     {
       "key": "game/stellar/xuannv",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/xuannv.json"
     },
     {
       "key": "game/stellar/xuannv_flames",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/xuannv-flames.json"
     },
     {
       "key": "game/stellar/models",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/models.json"
     },
     {
       "key": "game/stellar/st07_flames",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/st-07-flames.json"
     },
     {
       "key": "game/stellar/st07",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/st-07.json"
     },
     {
       "key": "game/stellar/moon",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/moon.jpg"
     },
     {
       "key": "game/stellar/names",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/names.json"
     },
     {
       "key": "game/stellar/pillars",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/pillars.png"
     },
     {
       "key": "game/stellar/questions",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/scripts/game/stellar/data/stellar_questions.json"
     },
     {
       "key": "game/stellar/planet",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/planet.png"
     },
     {
       "key": "game/stellar/rings",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/rings.png"
     },
     {
       "key": "game/stellar/sky",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/sky.png"
     },
     {
       "key": "game/stellar/sombreroGalaxy",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/sombrerogalaxy.png"
     },
     {
       "key": "game/stellar/whirlpoolGalaxy",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/game/stellar/whirlpoolgalaxy.png"
     },
     {
       "key": "game/stellar/surface",
-      "path": "5738fedf6a33f025a33634f9c2a83d1b733ba504ed8d0bab4ecfe55b0ad55f76.bundle",
+      "path": "197211946fa2ad1c1c67a656fb793a65567b78636ce133eba747de52da3e9a45.bundle",
       "asset_name": "assets/content/shader/game/stellarsurface.shader"
     },
     {
